@@ -14,7 +14,7 @@
 ## Architecture &Design
 •	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 ## Content
-•	Link to the content (questionnaire, pictures, links etc…)
+•	[图片汇总](http://pan.baidu.com/s/1i32ePyH)
 •	This may be in GitHub issues and labelled as Content
 •	We need to have access to all the content in one click!
 Scrums
