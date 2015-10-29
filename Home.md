@@ -3,7 +3,7 @@
 ### 陈婷婷 ![婷婷](http://ww3.sinaimg.cn/bmiddle/81d779fcgw1exhu5ooz8rj208j0bt74s.jpg) 2539131080@qq.com （Scrum Master） 
 ### 林敏敏 ![敏敏](http://ww2.sinaimg.cn/bmiddle/81d779fcgw1exhu5ocemkj208j0bt74r.jpg) 461717650@qq.com （Product Owner）
 ### 陈丽虹 ![丽虹](http://ww1.sinaimg.cn/bmiddle/81d779fcgw1exhu5n5taqj208j0bt74y.jpg) 1606534755@qq.com （developer）
-### 茹雨    1427920887@qq.com （developer）
+### 茹雨   ![茹雨](http://ww4.sinaimg.cn/bmiddle/81d779fcgw1exhu5rttpyj20qo0jrtad.jpg) 1427920887@qq.com （developer）
 
 ## Short description of the app
 • While the girls walked along at night, the children go home and met danger, can use this app to play a huge alarm sound,, also can in the user in the case of endangered and unable to report to the police for help.
