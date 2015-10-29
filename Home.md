@@ -35,6 +35,9 @@ Scrums
 * 	[Sprint planning3](https://github.com/guangcaixinxi/Protector/wiki/Sprint-planning3)
 
 
+##requirement-validation
+[requirement-validation](https://github.com/guangcaixinxi/Protector/wiki/requirement-validation)
+
 ## Process description
 	Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
