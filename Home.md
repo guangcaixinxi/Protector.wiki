@@ -1,14 +1,15 @@
 # Protector
 ## Team 
-### 陈婷婷 ![](http://pan.baidu.com/s/1dDwNtdB) 2539131080@qq.com （Scrum Master） 
-### 林敏敏
+### 陈婷婷  2539131080@qq.com （Scrum Master） 
+### 林敏敏  461717650@qq.com （Product Owner）
+### 陈丽虹  1606534755@qq.com （developer）
+### 茹雨    1427920887@qq.com （developer）
 
-•	Pictures, emails and roles
+
 ## Short description of the app
-•	In good English (not technical)
-•	Do not use words such as design, textboxes, screens, pages etc
+• While the girls walked along at night, the children go home and met danger, can use this app to play a huge alarm sound,, also can in the user in the case of endangered and unable to report to the police for help.
 ## Idea Proposal
-•	Link
+•	
 ## Product Backlog
 •	Link to the issues labelled by ‘Product Backlog’
 ## Architecture &Design
@@ -54,4 +55,3 @@ o	…
 •	Please do not use long urls. Use short urls
 •	The organization of the wiki can be changed but all the components must be available
 •	The size of the images on the wiki must be adapted
-
