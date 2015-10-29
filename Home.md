@@ -4,8 +4,7 @@
 ### 林敏敏  461717650@qq.com （Product Owner）
 ### 陈丽虹  1606534755@qq.com （developer）
 ### 茹雨    1427920887@qq.com （developer）
-![http://pan.baidu.com/s/1jG8iwE6#render-type=grid-view](http://pan.baidu.com/s/1jG8iwE6#render-type=grid-view)
-
+[http://pan.baidu.com/s/1jG8iwE6#render-type=grid-view](http://pan.baidu.com/s/1jG8iwE6#render-type=grid-view)
 ## Short description of the app
 • While the girls walked along at night, the children go home and met danger, can use this app to play a huge alarm sound,, also can in the user in the case of endangered and unable to report to the police for help.
 ## Idea Proposal
