@@ -16,12 +16,8 @@
 ## Content
 •	[图片汇总](http://pan.baidu.com/s/1i32ePyH)
 
-Scrums
-•	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Sprint 1
-•	Spring 2
-•	Sprint 3
-•	…
+##Scrummeeting
+[Scrummeeting](https://github.com/guangcaixinxi/Protector/wiki/Scrummeeting)
 ## Demo & Retrospectives
 •	Organized in inverse chronological order 
 •	Demo & Retrospectives 3
