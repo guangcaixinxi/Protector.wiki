@@ -32,8 +32,8 @@ Scrums
 ## Sprint planning
 
 * 	[SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
-* 	Sprint planning 2
-* 	Sprint planning 3
+* 	[Sprint planning2](https://github.com/guangcaixinxi/Protector/wiki/Sprint-planning2)
+* 	[Sprint planning3](https://github.com/guangcaixinxi/Protector/wiki/Sprint-planning3)
 
 
 ## Process description
