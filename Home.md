@@ -8,7 +8,7 @@
 ## Short description of the app
 • While the girls walked along at night, the children go home and met danger, can use this app to play a huge alarm sound,, also can in the user in the case of endangered and unable to report to the police for help.
 ## Idea Proposal
-•	[https://github.com/guangcaixinxi/Protector/wiki/Idea-Proposal](https://github.com/guangcaixinxi/Protector/wiki/Idea-Proposal)
+•	[Idea-Proposal](https://github.com/guangcaixinxi/Protector/wiki/Idea-Proposal)
 ## Product Backlog
 •	Link to the issues labelled by ‘Product Backlog’
 ## Architecture &Design
@@ -31,7 +31,7 @@ Scrums
 •	…
 ## Sprint planning
 
-* o	Sprint planning 1 [SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
+* o	[SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
 * o	Sprint planning 2
 * o	Sprint planning 3
 
