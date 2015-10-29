@@ -35,12 +35,11 @@
 [requirement-validation](https://github.com/guangcaixinxi/Protector/wiki/requirement-validation)
 
 ## 架构文件
-	Reflection on the process used during the project (to be done at the end of the semester)
+[架构文件](https://github.com/guangcaixinxi/Protector/wiki/%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)
 ## Communications
 面对面会议和微信
 ## 测试文档
-	Link
-
+[测试文档](https://github.com/guangcaixinxi/Protector/wiki/%E6%B5%8B%E8%AF%95%E6%96%87%E6%A1%A3)
 
 ## Tools
 * Andriod studio
