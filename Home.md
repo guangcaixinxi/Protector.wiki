@@ -19,11 +19,7 @@
 ##Scrummeeting
 [Scrummeeting](https://github.com/guangcaixinxi/Protector/wiki/Scrummeeting)
 ## Demo & Retrospectives
-•	Organized in inverse chronological order 
-•	Demo & Retrospectives 3
-•	Demo & Retrospectives 2
-•	Demo & Retrospectives 1
-•	…
+[Demo-&-Retrospectives](https://github.com/guangcaixinxi/Protector/wiki/Demo-&-Retrospectives)
 ## Sprint planning
 
 * 	[SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
