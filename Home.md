@@ -35,20 +35,19 @@ Scrums
 * 	Sprint planning 2
 * 	Sprint planning 3
 ## Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
+	Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+面对面会议和微信
 ## Calendar 
-•	Link
+	Link
 ## Tools
-•	List of tools for the project organized by Project Management, Technical and Communications tools
-•	List all the tools
-
+* andriod studio
+* eclipse
+* photoshop
 ## NB: 
-•	The organization of the wiki is important
-•	The English is important
-•	The form is important. It must be easy for the reader to go through all the material
-•	Create pages if necessary to make the documentation easier to read
+	The organization of the wiki is important
+	The English is important
+	The form is important. It must be easy for the reader to go through all the material
+	Create pages if necessary to make the documentation easier to read
 •	Please do not use long urls. Use short urls
-•	The organization of the wiki can be changed but all the components must be available
-•	The size of the images on the wiki must be adapted
+	The size of the images on the wiki must be adapted
