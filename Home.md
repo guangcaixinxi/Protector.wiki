@@ -29,13 +29,12 @@ Scrums
 •	Demo & Retrospectives 2
 •	Demo & Retrospectives 1
 •	…
-## Testing
-•	Link to bug reports organized by sprint
-o	Sprint 1
-o	Sprint 2
-o	Sprint 2
-o	…
-•	Reports on testing
+## Sprint planning
+
+* o	Sprint planning 1 [SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
+* o	Sprint planning 2
+* o	Sprint planning 3
+
 ## Process description
 •	Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
