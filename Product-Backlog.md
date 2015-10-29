@@ -1,1 +1,1 @@
-![backlog](http://ww1.sinaimg.cn/bmiddle/c3e48862gw1exi5a6d39mj20f805wdgj.jpg)
+![backlog](http://ww1.sinaimg.cn/mw1024/c3e48862gw1exi5a6d39mj20f805wdgj.jpg)
