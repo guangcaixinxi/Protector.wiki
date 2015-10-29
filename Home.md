@@ -10,7 +10,7 @@
 ## Idea Proposal
 •	[Idea-Proposal](https://github.com/guangcaixinxi/Protector/wiki/Idea-Proposal)
 ## Product Backlog
-•	Link to the issues labelled by ‘Product Backlog’
+[Product Backlog](https://github.com/guangcaixinxi/Protector/wiki/Product-Backlog)
 ## Architecture &Design
 •	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 ## Content
