@@ -34,6 +34,8 @@ Scrums
 * 	[SprintPlanning1](https://github.com/guangcaixinxi/Protector/wiki/SprintPlanning1)
 * 	Sprint planning 2
 * 	Sprint planning 3
+
+
 ## Process description
 	Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
