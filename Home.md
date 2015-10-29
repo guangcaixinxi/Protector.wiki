@@ -1,6 +1,7 @@
 # Protector
 ## Team 
-•	陈婷婷 ![](http://yun.baidu.com/?ref=PPZQ#view/type=share&category=3&filter=10000) 2539131080@qq.com （Scrum Master） 
+### 陈婷婷 ![](http://yun.baidu.com/?ref=PPZQ#view/type=share&category=3&filter=10000) 2539131080@qq.com （Scrum Master） 
+### 林敏敏
 
 •	Pictures, emails and roles
 ## Short description of the app
