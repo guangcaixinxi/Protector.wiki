@@ -11,8 +11,8 @@
 •	[Idea-Proposal](https://github.com/guangcaixinxi/Protector/wiki/Idea-Proposal)
 ## Product Backlog
 [Product Backlog](https://github.com/guangcaixinxi/Protector/wiki/Product-Backlog)
-## Architecture &Design
-•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+## SoftwareProcessReflection
+•	
 ## Content
 •	[图片汇总](http://pan.baidu.com/s/1i32ePyH)
 
