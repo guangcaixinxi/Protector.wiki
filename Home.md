@@ -43,13 +43,8 @@ Scrums
 ## Calendar 
 	Link
 ## Tools
-* andriod studio
+* Andriod studio
 * eclipse
 * photoshop
-## NB: 
-	The organization of the wiki is important
-	The English is important
-	The form is important. It must be easy for the reader to go through all the material
-	Create pages if necessary to make the documentation easier to read
-•	Please do not use long urls. Use short urls
-	The size of the images on the wiki must be adapted
+* github
+* Microsoft Office
