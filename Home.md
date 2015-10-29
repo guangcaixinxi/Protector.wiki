@@ -34,12 +34,14 @@
 ##requirement-validation
 [requirement-validation](https://github.com/guangcaixinxi/Protector/wiki/requirement-validation)
 
-## Process description
+## 架构文件
 	Reflection on the process used during the project (to be done at the end of the semester)
 ## Communications
 面对面会议和微信
-## Calendar 
+## 测试文档
 	Link
+
+
 ## Tools
 * Andriod studio
 * eclipse
