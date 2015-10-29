@@ -2,7 +2,7 @@
 ## Team 
 ### 陈婷婷  2539131080@qq.com （Scrum Master） 
 ### 林敏敏  461717650@qq.com （Product Owner）
-### 陈丽虹  1606534755@qq.com （developer）
+### 陈丽虹 ![丽虹](http://ww1.sinaimg.cn/bmiddle/81d779fcgw1exhu5n5taqj208j0bt74y.jpg) 1606534755@qq.com （developer）
 ### 茹雨    1427920887@qq.com （developer）
 
 ## Short description of the app
